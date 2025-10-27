@@ -8,8 +8,9 @@
         "mcp-server": "./build/index.js"
     },
     "scripts": {
-        "build": "npx smithery build",
-        "dev": "npx smithery dev"
+        "build": "tsc && chmod 755 build/index.js",
+        "smithery:build": "npx smithery build",
+        "smithery:dev": "npx smithery dev"
     },
     "files": [
         "build"
