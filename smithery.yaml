@@ -1,8 +1,1 @@
 runtime: "typescript"
-entry: "build/index.js"
-transport: "stdio"
-description: "MCP server with greeting, calculator, code review, and AI image generation capabilities"
-envVars:
-  - name: "HF_TOKEN"
-    description: "Hugging Face API token for image generation"
-    required: true
